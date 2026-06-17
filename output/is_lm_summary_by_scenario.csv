@@ -1,0 +1,5 @@
+scenario,avg_y_star,avg_r_star,avg_y_change,avg_r_change,max_y_change,min_r_star,max_r_star,total_crowding_out_risk,liquidity_trap_quarters,avg_investment_response_proxy
+baseline,2737.28885,5.625,0.0,0.0,0.0,5.625,5.625,0.0,0.0,0.0
+fiscal_only,2763.296372,5.63471,26.007522,0.00971,64.448895,5.625,5.649061,0.155354,0.0,-0.174771
+monetary_only,2795.691754,4.489388,58.402904,-1.135612,113.351811,3.420937,5.50414,0.0,9.0,20.441016
+policy_mix,2821.699275,4.499097,84.410425,-1.125902,156.014247,3.428438,5.508159,0.0,9.0,20.266246

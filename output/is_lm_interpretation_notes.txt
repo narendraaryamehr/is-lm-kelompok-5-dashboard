@@ -1,0 +1,29 @@
+RINGKASAN INTERPRETASI SIMULASI IS-LM
+================================================
+
+Model yang digunakan adalah centered IS-LM, yaitu baseline dikalibrasi pada rata-rata kondisi tahun 2019.
+Dengan cara ini, hasil simulasi tidak lagi menghasilkan suku bunga negatif ekstrem dan lebih aman untuk interpretasi laporan.
+
+1. Baseline
+- Baseline menghasilkan Y* sekitar 2737.29 triliun dan r* sekitar 5.62%.
+- Nilai baseline dipakai sebagai titik pembanding, bukan klaim bahwa ekonomi aktual selalu sama dengan baseline.
+
+2. Fiskal saja
+- Pada 2020Q3, skenario fiscal_only menaikkan Y* sebesar 60.01 triliun dari baseline.
+- Namun r* juga naik tipis sebesar 0.0224 poin, sehingga muncul risiko crowding out kecil.
+- Pada 2020Q4, kenaikan Y* dari fiscal_only sebesar 17.37 triliun.
+
+3. Moneter saja
+- Pada 2020Q3, skenario monetary_only menaikkan Y* sebesar 50.50 triliun dan menurunkan r* sebesar 0.9820 poin.
+- Pada 2020Q4, monetary_only menaikkan Y* sebesar 51.08 triliun dan menurunkan r* sebesar 0.9932 poin.
+
+4. Policy mix
+- Pada 2020Q3, policy_mix memberi dampak output terbesar, yaitu kenaikan Y* sebesar 110.51 triliun.
+- Pada 2020Q3, r* dalam policy_mix tetap lebih rendah dari baseline sebesar 0.9596 poin.
+- Pada 2020Q4, policy_mix menaikkan Y* sebesar 68.45 triliun dan tetap menjaga r* lebih rendah dari baseline.
+
+5. Kesimpulan teknis
+- Ekspansi fiskal mendorong output, tetapi jika berdiri sendiri dapat menaikkan suku bunga tipis sehingga muncul risiko crowding out.
+- Ekspansi moneter mendorong output sekaligus menurunkan suku bunga.
+- Policy mix menjadi skenario paling kuat karena menggabungkan dorongan output dari sisi fiskal dan penurunan tekanan suku bunga dari sisi moneter.
+- Flag liquidity trap perlu ditafsirkan hati-hati: dalam simulasi ini ia menunjukkan kondisi suku bunga aktual rendah dan ekspansi likuiditas besar, bukan bukti mutlak terjadinya liquidity trap.
