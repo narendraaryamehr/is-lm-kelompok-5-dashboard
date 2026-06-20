@@ -4,6 +4,40 @@ import math
 import pandas as pd
 import streamlit as st
 
+# Label tampilan untuk skenario agar tabel tidak menampilkan kode teknis
+SCENARIO_LABEL_MAP = {
+    "baseline": "Baseline",
+    "fiscal_only": "Fiskal ekspansif",
+    "monetary_only": "Moneter ekspansif",
+    "policy_mix": "Bauran fiskal-moneter",
+}
+
+def _labelize_scenario_table(data):
+    try:
+        if hasattr(data, "columns"):
+            data = data.copy()
+            if "scenario" in data.columns:
+                data["scenario"] = data["scenario"].replace(SCENARIO_LABEL_MAP)
+                data = data.rename(columns={"scenario": "Skenario"})
+            if "Skenario" in data.columns:
+                data["Skenario"] = data["Skenario"].replace(SCENARIO_LABEL_MAP)
+    except Exception:
+        pass
+    return data
+
+_original_st_dataframe = st.dataframe
+_original_st_table = st.table
+
+def _dataframe_with_scenario_labels(data=None, *args, **kwargs):
+    return _original_st_dataframe(_labelize_scenario_table(data), *args, **kwargs)
+
+def _table_with_scenario_labels(data=None, *args, **kwargs):
+    return _original_st_table(_labelize_scenario_table(data), *args, **kwargs)
+
+st.dataframe = _dataframe_with_scenario_labels
+st.table = _table_with_scenario_labels
+
+
 from pyecharts import options as opts
 from pyecharts.charts import Line, Bar
 from streamlit_echarts import st_pyecharts
