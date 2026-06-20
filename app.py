@@ -660,7 +660,7 @@ def main():
             line_chart(
                 df_view,
                 "r_change_from_baseline",
-                "Grafik 4. Δr (Perubahan Suku Bunga) dari Baseline",
+                "Grafik 4. Δr (Perubahan Suku Bunga) dari 𝘉𝘢𝘴𝘦𝘭𝘪𝘯𝘦",
                 "Δr / perubahan suku bunga dari baseline",
             ),
             height="460px",
